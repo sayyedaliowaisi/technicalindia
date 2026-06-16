@@ -3,17 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="bWYqnYJtHyTiK8Vx6c_D3dH8030EwV7g4IePtb_XRRo" />
 
     <title>@yield('title', 'Technical India')</title>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-123ABC456D"></script>
 
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SJTEGY9842"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-gtag('config', 'G-123ABC456D');
+  gtag('config', 'G-SJTEGY9842');
 </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
